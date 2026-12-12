@@ -48,6 +48,3 @@ BUILT FOR EVERYDAY DESIGN WORK
 
 PROVEN MODELS
 The calculations use well-established closed-form models from the RF literature, including Hammerstad and Jensen and Kirschning and Jansen for microstrip, Cohn for coupled stripline, and Wadell for coplanar waveguide, with dispersion included where the model supports it.
-
-OPEN SOURCE
-LineCalc RF is free and open source under the GNU GPL v3. Source code, issues and feedback: https://github.com/rookiepeng/tx-line-calculator
