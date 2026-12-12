@@ -41,3 +41,4 @@ mobile/\.classpath
 
 *.aab
 /.kotlin
+/mobile/release
