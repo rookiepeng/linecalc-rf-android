@@ -1,10 +1,10 @@
 # Privacy Policy
 
-**Tx-Line Calculator** (package `com.rookiedev.microwavetools`)
+**LineCalc RF** (previously named Tx-Line Calculator, package `com.rookiedev.microwavetools`)
 
 Last updated: November 10, 2026
 
-This policy explains how the Tx-Line Calculator Android app handles your information. In short: the app does not collect, store on any server, or share any personal data.
+This policy explains how the LineCalc RF Android app handles your information. In short: the app does not collect, store on any server, or share any personal data.
 
 ## Information the app collects
 
@@ -34,7 +34,7 @@ The app is a general engineering tool and is not directed at children. It collec
 
 ## Open source
 
-Tx-Line Calculator is open source under the GNU GPL v3. You can review exactly what the app does in its source code: https://github.com/rookiepeng/tx-line-calculator
+LineCalc RF is open source under the GNU GPL v3. You can review exactly what the app does in its source code: https://github.com/rookiepeng/tx-line-calculator
 
 ## Changes to this policy
 

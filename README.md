@@ -1,6 +1,6 @@
-<img src="./pics/play-store/feature_graphic.png" width="720" alt="Tx-Line Calculator">
+<img src="./pics/play-store/feature_graphic.png" width="720" alt="LineCalc RF">
 
-# Tx-Line Calculator
+# LineCalc RF
 
 <a href="https://play.google.com/store/apps/details?id=com.rookiedev.microwavetools"><img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" height="70"></a>
 

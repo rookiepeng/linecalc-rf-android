@@ -6,7 +6,7 @@ Analyze and synthesize microstrip, stripline, CPW and coaxial transmission lines
 
 ## Full description (4000 characters max)
 
-Tx-Line Calculator is a transmission line calculator for RF and microwave engineers, students and hobbyists. Enter the physical dimensions of a line to get its characteristic impedance and electrical length, or enter the impedance you need and let the app find the dimensions.
+LineCalc RF (previously named Tx-Line Calculator) is a transmission line calculator for RF and microwave engineers, students and hobbyists. Enter the physical dimensions of a line to get its characteristic impedance and electrical length, or enter the impedance you need and let the app find the dimensions.
 
 SEVEN LINE TYPES
 • Microstrip line
@@ -50,4 +50,4 @@ PROVEN MODELS
 The calculations use well-established closed-form models from the RF literature, including Hammerstad and Jensen and Kirschning and Jansen for microstrip, Cohn for coupled stripline, and Wadell for coplanar waveguide, with dispersion included where the model supports it.
 
 OPEN SOURCE
-Tx-Line Calculator is free and open source under the GNU GPL v3. Source code, issues and feedback: https://github.com/rookiepeng/tx-line-calculator
+LineCalc RF is free and open source under the GNU GPL v3. Source code, issues and feedback: https://github.com/rookiepeng/tx-line-calculator
