@@ -40,3 +40,4 @@ app/\.classpath
 mobile/\.classpath
 
 *.aab
+/.kotlin

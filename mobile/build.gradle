@@ -11,8 +11,8 @@ android {
 
     defaultConfig {
         minSdk = 30
-        versionCode = 56
-        versionName = "6.2"
+        versionCode = 58
+        versionName = "7.1"
     }
     buildTypes {
         release {
