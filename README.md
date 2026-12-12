@@ -48,7 +48,15 @@ The project has been kept alive and occasionally updated ever since.
 <img src="./pics/play-store/phone_2.png" width="200" alt="Editing the substrate height highlights it on the diagram">
 <img src="./pics/play-store/phone_3.png" width="200" alt="Coupled microstrip line parameters">
 <img src="./pics/play-store/phone_4.png" width="200" alt="Coaxial line in dark mode">
-<img src="./pics/play-store/phone_5.png" width="200" alt="Navigation drawer with all line types">
+<img src="./pics/play-store/phone_5.png" width="200" alt="Navigation drawer listing the line types">
+<img src="./pics/play-store/phone_6.png" width="200" alt="Results with loss, guided wavelength and delay">
+<img src="./pics/play-store/phone_7.png" width="200" alt="Frequency sweep of loss with a cursor">
+
+<img src="./pics/play-store/tablet_1.png" width="400" alt="Microstrip line on a tablet">
+<img src="./pics/play-store/tablet_2.png" width="400" alt="Coupled coplanar waveguide on a tablet with the gap highlighted">
+<img src="./pics/play-store/tablet_3.png" width="400" alt="Frequency sweep on a tablet">
+<img src="./pics/play-store/tablet_4.png" width="400" alt="Coaxial line on a tablet in dark mode">
+<img src="./pics/play-store/tablet_5.png" width="400" alt="Quick tools on a tablet">
 
 ## Requirements
 
@@ -81,7 +89,7 @@ Every calculator is checked against independent implementations of the published
 
 - `mobile/src/main/java/.../libs/` — the transmission line models and calculators
 - `mobile/src/main/java/.../ui/` — the Jetpack Compose UI: one shared calculator screen, line diagrams and theme
-- `pics/play-store/` — Google Play feature graphic and phone screenshots
+- `pics/play-store/` — Google Play feature graphic, phone and tablet screenshots
 
 ## Privacy
 
