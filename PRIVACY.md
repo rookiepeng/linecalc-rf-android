@@ -32,10 +32,6 @@ The **Help & feedback** item opens your own email app with the developer's addre
 
 The app is a general engineering tool and is not directed at children. It collects no information from anyone, including children under 13.
 
-## Open source
-
-LineCalc RF is open source under the GNU GPL v3. You can review exactly what the app does in its source code: https://github.com/rookiepeng/linecalc-rf-android
-
 ## Changes to this policy
 
 If the app's handling of information changes, this policy will be updated and the date at the top revised. Significant changes will also be noted in the app's release notes.
