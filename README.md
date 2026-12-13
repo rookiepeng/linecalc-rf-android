@@ -95,8 +95,8 @@ Every calculator is checked against independent implementations of the published
 
 ## Privacy
 
-The app collects no personal data. See the [Privacy Policy](PRIVACY.md).
+The Android app collects no personal data. The [Privacy Policy](PRIVACY.md) covers both the Android and the iOS app.
 
 ## License
 
-Copyright © Zhengyu Peng. All rights reserved. This project is no longer open source; the source code may not be used, copied, modified or distributed without permission.
+This project is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for details.

@@ -42,3 +42,4 @@ mobile/\.classpath
 *.aab
 /.kotlin
 /mobile/release
+.DS_Store
