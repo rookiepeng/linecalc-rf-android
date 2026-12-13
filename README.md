@@ -1,4 +1,4 @@
-<img src="./pics/play-store/feature_graphic.png" width="720" alt="LineCalc RF">
+<img src="./play-store/graphics/feature_graphic.png" width="720" alt="LineCalc RF">
 
 # LineCalc RF
 
@@ -44,19 +44,19 @@ The project has been kept alive and occasionally updated ever since.
 
 ## Screenshots
 
-<img src="./pics/play-store/phone_1.png" width="200" alt="Microstrip line after Synthesize">
-<img src="./pics/play-store/phone_2.png" width="200" alt="Editing the substrate height highlights it on the diagram">
-<img src="./pics/play-store/phone_3.png" width="200" alt="Coupled microstrip line parameters">
-<img src="./pics/play-store/phone_4.png" width="200" alt="Coaxial line in dark mode">
-<img src="./pics/play-store/phone_5.png" width="200" alt="Navigation drawer listing the line types">
-<img src="./pics/play-store/phone_6.png" width="200" alt="Results with loss, guided wavelength and delay">
-<img src="./pics/play-store/phone_7.png" width="200" alt="Frequency sweep of loss with a cursor">
+<img src="./play-store/screenshots/phone/phone_1.png" width="200" alt="Microstrip line after Synthesize">
+<img src="./play-store/screenshots/phone/phone_2.png" width="200" alt="Editing the substrate height highlights it on the diagram">
+<img src="./play-store/screenshots/phone/phone_3.png" width="200" alt="Coupled microstrip line parameters">
+<img src="./play-store/screenshots/phone/phone_4.png" width="200" alt="Coaxial line in dark mode">
+<img src="./play-store/screenshots/phone/phone_5.png" width="200" alt="Navigation drawer listing the line types">
+<img src="./play-store/screenshots/phone/phone_6.png" width="200" alt="Results with loss, guided wavelength and delay">
+<img src="./play-store/screenshots/phone/phone_7.png" width="200" alt="Frequency sweep of loss with a cursor">
 
-<img src="./pics/play-store/tablet_1.png" width="400" alt="Microstrip line on a tablet">
-<img src="./pics/play-store/tablet_2.png" width="400" alt="Coupled coplanar waveguide on a tablet with the gap highlighted">
-<img src="./pics/play-store/tablet_3.png" width="400" alt="Frequency sweep on a tablet">
-<img src="./pics/play-store/tablet_4.png" width="400" alt="Coaxial line on a tablet in dark mode">
-<img src="./pics/play-store/tablet_5.png" width="400" alt="Quick tools on a tablet">
+<img src="./play-store/screenshots/tablet/tablet_1.png" width="400" alt="Microstrip line on a tablet">
+<img src="./play-store/screenshots/tablet/tablet_2.png" width="400" alt="Coupled coplanar waveguide on a tablet with the gap highlighted">
+<img src="./play-store/screenshots/tablet/tablet_3.png" width="400" alt="Frequency sweep on a tablet">
+<img src="./play-store/screenshots/tablet/tablet_4.png" width="400" alt="Coaxial line on a tablet in dark mode">
+<img src="./play-store/screenshots/tablet/tablet_5.png" width="400" alt="Quick tools on a tablet">
 
 ## Requirements
 
@@ -89,7 +89,9 @@ Every calculator is checked against independent implementations of the published
 
 - `mobile/src/main/java/.../libs/` — the transmission line models and calculators
 - `mobile/src/main/java/.../ui/` — the Jetpack Compose UI: one shared calculator screen, line diagrams and theme
-- `pics/play-store/` — Google Play feature graphic, phone and tablet screenshots
+- `play-store/` — Google Play listing: `listing.md` (store text), `graphics/` (icon and feature graphic) and `screenshots/` (phone and tablet)
+- `design/` — source artwork: the logo and the SVGs behind some of the app icons
+- `docs/` — the calculator validation report
 
 ## Privacy
 

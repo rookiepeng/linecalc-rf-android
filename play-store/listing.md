@@ -8,7 +8,7 @@ Analyze and synthesize microstrip, stripline, CPW and coaxial transmission lines
 
 LineCalc RF (previously named Tx-Line Calculator) is a transmission line calculator for RF and microwave engineers, students and hobbyists. Enter the physical dimensions of a line to get its characteristic impedance and electrical length, or enter the impedance you need and let the app find the dimensions.
 
-SEVEN LINE TYPES
+ELEVEN LINE TYPES
 • Microstrip line
 • Coupled microstrip line
 • Stripline

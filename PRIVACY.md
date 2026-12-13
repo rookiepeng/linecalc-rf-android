@@ -34,7 +34,7 @@ The app is a general engineering tool and is not directed at children. It collec
 
 ## Open source
 
-LineCalc RF is open source under the GNU GPL v3. You can review exactly what the app does in its source code: https://github.com/rookiepeng/tx-line-calculator
+LineCalc RF is open source under the GNU GPL v3. You can review exactly what the app does in its source code: https://github.com/rookiepeng/linecalc-rf-android
 
 ## Changes to this policy
 
