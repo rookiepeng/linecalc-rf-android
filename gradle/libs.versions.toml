@@ -4,7 +4,7 @@ agp = "9.5.3"
 composeBom = "2026.12.00"
 gradle-toolchains-foojay-resolver-convention = "1.0.0"
 junit-version = "4.13.2"
-json = "20260814"
+json = "20261213"
 kotlin = "2.5.0"
 lifecycle = "2.10.0"
 
